@@ -16,6 +16,7 @@
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
 <img src="https://img.shields.io/badge/ASP.NET_MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/150%2B_REPOS-00f5ff?style=for-the-badge&labelColor=05070d&logo=github"/>
+<img src="https://img.shields.io/badge/100%2B_LIVE_PROJECTS-00ff9c?style=for-the-badge&labelColor=05070d"/>
 </p>
 
 <p>
@@ -39,7 +40,7 @@
 
 <br/>
 
-I've delivered **150+ client projects** across healthcare, law enforcement, retail, education, food, textile and AI. I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who builds software products end to end: database design, APIs, web and mobile clients, cloud deployment and post-launch support. I hold a **BS in Computer Science** from KIET (2020–2025) and have a **strong command of .NET and C#** (ASP.NET MVC, WinForms, SQL Server) alongside a modern **React / Node.js / Flutter** stack, with a growing emphasis on **AI agents, voice AI and generative media**.
+I've delivered **150+ client projects**, with **100+ live in production**, across healthcare, law enforcement, retail, education, food, textile and AI. I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who builds software products end to end: database design, APIs, web and mobile clients, cloud deployment and post-launch support. I hold a **BS in Computer Science** from KIET (2020–2025) and have a **strong command of .NET and C#** (ASP.NET MVC, WinForms, SQL Server) alongside a modern **React / Node.js / Flutter** stack, with a growing emphasis on **AI agents, voice AI and generative media**.
 
 <table align="center" width="100%">
 <tr>
@@ -165,7 +166,7 @@ I've delivered **150+ client projects** across healthcare, law enforcement, reta
 <a id="-featured-products"></a>
 <img src="./hdr-04.svg" width="100%"/>
 
-<p align="center"><i>Deployed, running, and used. Not mockups.</i></p>
+<p align="center"><b>100+ live projects</b> deployed and in real use. <i>Not mockups.</i><br/>Three highlights below, with the full list in the <a href="#-client-work">client work</a> and <a href="#-project-universe">150+ repos</a> sections.</p>
 
 <table align="center" width="100%">
 <tr>
@@ -243,7 +244,7 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <a id="-client-work"></a>
 <img src="./hdr-05.svg" width="100%"/>
 
-<p align="center"><b>150+ client projects delivered</b> across industries. <i>The public repos below are a sample of that work.</i></p>
+<p align="center"><b>150+ client projects delivered, 100+ live</b> across industries. <i>The public repos below are a sample of that work.</i></p>
 
 <div align="center"><img src="./clients.svg" width="100%"/></div>
 
@@ -514,7 +515,7 @@ flowchart LR
 
 <details>
 <summary><b>How many projects have you delivered?</b></summary>
-<br/>150+ client projects across healthcare, law enforcement, retail, education, food, textile and AI. The public repositories above (150+) are a sample of that work.
+<br/>150+ client projects across healthcare, law enforcement, retail, education, food, textile and AI, with 100+ of them live in production. The public repositories above (150+) are a sample of that work.
 </details>
 
 <details>

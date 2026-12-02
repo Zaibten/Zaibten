@@ -1,46 +1,65 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:2e1065,100:00f5d4&height=300&section=header&text=MUZAMIL%20KHAN&fontSize=62&fontColor=00f5d4&animation=fadeIn&fontAlignY=40&desc=%3E%20Full-Stack%20Developer%20%E2%80%A2%20Product%20Builder%20%E2%80%A2%20AI%20Integrator&descAlignY=62&descAlign=50&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0b2a3a,100:00f5ff&height=300&section=header&text=MUZAMIL%20KHAN&fontSize=64&fontColor=00f5ff&animation=fadeIn&fontAlignY=38&desc=%5B%20FULL-STACK%20DEVELOPER%20%C2%B7%20PRODUCT%20BUILDER%20%C2%B7%20AI%20ENTHUSIAST%20%5D&descSize=18&descAlignY=60&descAlign=50&stroke=00f5ff&strokeWidth=1" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2200&pause=700&color=00F5D4&background=0D111700&center=true&vCenter=true&width=900&height=60&lines=%3E+booting+muzamil.ai+...;%3E+loading+modules%3A+web+%7C+mobile+%7C+backend+%7C+cloud;%3E+status%3A+ONLINE+%E2%80%94+shipping+real+products;%3E+idea+%E2%86%92+code+%E2%86%92+deploy+%E2%86%92+scale;%3E+type+%27hire+me%27+to+continue+_" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00F5FF&background=0D111700&center=true&vCenter=true&multiline=true&width=860&height=120&lines=%3E+initializing+muzamil.ai+...;%3E+loading+modules%3A+React+%7C+Node+%7C+Flutter+%7C+MongoDB;%3E+status%3A+ONLINE+%E2%9A%A1+open+to+work;%3E+I+turn+product+ideas+into+live+software" alt="typing"/>
 
 <br/>
 
-[![Hire Me](https://img.shields.io/badge/%E2%9A%A1_HIRE_ME-AVAILABLE-00f5d4?style=for-the-badge&labelColor=0d1117)](mailto:muzamilkhanofficials@gmail.com)
-[![Response](https://img.shields.io/badge/REPLY_TIME-%3C24H-7c3aed?style=for-the-badge&labelColor=0d1117)]()
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/muzamil-khan-6840b2292/)
-[![Visitors](https://komarev.com/ghpvc/?username=Zaibten&style=for-the-badge&color=00f5d4&labelColor=0d1117&label=VISITORS)](https://github.com/Zaibten)
+[![Hire Me](https://img.shields.io/badge/%E2%9A%A1_HIRE_ME-AVAILABLE_NOW-00f5ff?style=for-the-badge&labelColor=0d1117)](mailto:muzamilkhanofficials@gmail.com)
+[![Response](https://img.shields.io/badge/RESPONSE-%3C%2024H-00ff9c?style=for-the-badge&labelColor=0d1117&logo=googlechat&logoColor=00ff9c)]()
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-7c3aed?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muzamil-khan-6840b2292/)
+[![Visitors](https://komarev.com/ghpvc/?username=Zaibten&style=for-the-badge&color=00f5ff&labelColor=0d1117&label=VISITORS)](https://github.com/Zaibten)
+
+<br/>
+
+<a href="#-live-products"><img src="https://img.shields.io/badge/01_LIVE_PRODUCTS-0d1117?style=flat-square&logo=rocket&logoColor=00f5ff&labelColor=0d1117&color=00f5ff"/></a>
+<a href="#-case-studies"><img src="https://img.shields.io/badge/02_CASE_STUDIES-0d1117?style=flat-square&logo=files&logoColor=00ff9c&color=00ff9c"/></a>
+<a href="#-stack"><img src="https://img.shields.io/badge/03_STACK-0d1117?style=flat-square&logo=stackshare&logoColor=7c3aed&color=7c3aed"/></a>
+<a href="#-github-stats"><img src="https://img.shields.io/badge/04_STATS-0d1117?style=flat-square&logo=github&logoColor=00f5ff&color=00f5ff"/></a>
+<a href="#-contact"><img src="https://img.shields.io/badge/05_CONTACT-0d1117?style=flat-square&logo=gmail&logoColor=ff2d95&color=ff2d95"/></a>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7c3aed,100:ff2d95&height=3&width=100%25" width="100%"/>
+
+<div align="center">
+
+```text
+      ╭─────────╮
+      │ ◉     ◉ │      ┌───────────────────────────────────────┐
+      │    ▽    │  ──▶ │  Hello, human. I'm Muzamil's AI-core. │
+      │  ╰───╯  │      │  Scanning profile... 100% complete.   │
+      ╰──┬───┬──╯      └───────────────────────────────────────┘
+     ╭───┴───┴───╮
+     │  ▓▓▓▓▓▓▓  │     SYSTEM: online   UPTIME: 24/7   MODE: build
+     ╰───────────╯
+```
+
+</div>
+
+## 🤖 `whoami`
 
 ```json
 {
   "name": "Muzamil Khan",
   "role": "Full-Stack Developer & Product Builder",
-  "location": "Karachi, Pakistan",
-  "stack": ["React", "Next.js", "Node.js", "Flutter", "MongoDB", "Vercel"],
-  "mode": "end-to-end delivery",
-  "status": "online",
-  "open_to": ["freelance", "MVP sprints", "long-term product work"]
+  "location": "Karachi, Pakistan 🇵🇰",
+  "education": "BS Computer Science — KIET (2020–2025)",
+  "languages": ["Urdu (native)", "English (B2)"],
+  "mission": "Ship real products with global reach",
+  "stack": ["React", "Next.js", "Node.js", "Flutter", "React Native", "MongoDB"],
+  "deploys_on": ["Vercel", "Azure"],
+  "currently": "Building AI-powered products",
+  "status": "OPEN_TO_WORK"
 }
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00f5d4,100:7c3aed&height=3&width=100%25" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7c3aed,100:ff2d95&height=3&width=100%25" width="100%"/>
 
-<div align="center">
+## 🛰️ Live Products
 
-`✅ Live production apps` &nbsp; `✅ End-to-end delivery` &nbsp; `✅ Web + Mobile` &nbsp; `✅ Cloud-native`
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:00f5d4&height=3&width=100%25" width="100%"/>
-
-<a id="live-products"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20LIVE_PRODUCTS&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
-
-<p align="center"><code>not mockups — real deployments running in production</code></p>
+<p align="center"><i>Not mockups — deployed and running in production.</i></p>
 
 <table align="center" width="100%">
 <tr>
@@ -49,9 +68,12 @@
 ### 🔎 [SelectAITool.com](https://selectaitool.com)
 **AI Tools Directory**
 
-`React` `Node.js` `MongoDB` `Algolia`
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Node](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=3C873A)
+![Mongo](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![Algolia](https://img.shields.io/badge/Algolia-0d1117?style=flat-square&logo=algolia&logoColor=5468FF)
 
-Searchable AI tools directory with multi-pass fuzzy search (Levenshtein scoring) and an Excel bulk-upload pipeline.
+Searchable AI-tool directory with multi-pass fuzzy search (Levenshtein scoring) and Excel bulk-upload ingestion.
 
 </td>
 <td width="33%" valign="top">
@@ -59,9 +81,12 @@ Searchable AI tools directory with multi-pass fuzzy search (Levenshtein scoring)
 ### 🔄 Code Sync
 **Cross-Device Sync App**
 
-`Flutter` `Node.js` `Vercel` `MongoDB`
+![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=02569B)
+![Node](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=3C873A)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white)
+![Mongo](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
 
-Flutter app on a serverless Node.js API, with an animated, bcrypt-secured admin panel.
+Flutter app on a serverless Node.js API, with an animated bcrypt-secured admin panel.
 
 </td>
 <td width="33%" valign="top">
@@ -69,16 +94,24 @@ Flutter app on a serverless Node.js API, with an animated, bcrypt-secured admin 
 ### 👷 LabourHub
 **Labour Marketplace**
 
-`React` `TypeScript` `Node.js` `Vercel`
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![TS](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Node](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=3C873A)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white)
 
-Marketplace with a real-time Chart.js admin dashboard, automated agreement emails and push notifications.
+Marketplace with real-time Chart.js admin dashboard, agreement emails and push notifications.
 
 </td>
 </tr>
 </table>
 
-<a id="case-studies"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20CASE_STUDIES&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2400&pause=1000&color=00FF9C&background=0D111700&center=true&vCenter=true&width=650&lines=%24+curl+-I+https%3A%2F%2Fselectaitool.com+%E2%86%92+200+OK;%24+status+--all+%E2%86%92+all+systems+operational" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7c3aed,100:ff2d95&height=3&width=100%25" width="100%"/>
+
+## 📂 Case Studies
 
 <details open>
 <summary><b>🔎 SelectAITool.com — making thousands of AI tools findable</b></summary>
@@ -86,9 +119,9 @@ Marketplace with a real-time Chart.js admin dashboard, automated agreement email
 
 | | |
 |---|---|
-| **Problem** | Users couldn't find the right AI tool in a large, growing catalog — keyword search wasn't enough. |
-| **Approach** | React/Node.js/MongoDB platform with Algolia search, plus a custom multi-pass fuzzy search (Levenshtein) for typos and near-matches. Excel bulk-upload pipeline and profession-based filter modals. |
-| **Result** | Live at **selectaitool.com** with fast, forgiving search and a content pipeline with no per-tool manual entry. |
+| **`PROBLEM`** | Users couldn't find the right AI tool in a large, growing catalog — keyword search wasn't enough. |
+| **`APPROACH`** | React/Node/MongoDB platform with Algolia search, plus a custom multi-pass fuzzy search (Levenshtein) for typos and near-matches. Excel bulk-upload pipeline and profession-based filter modals. |
+| **`RESULT`** | Live production directory with fast, forgiving search and a content pipeline that needs no per-tool manual entry. |
 
 </details>
 
@@ -98,9 +131,9 @@ Marketplace with a real-time Chart.js admin dashboard, automated agreement email
 
 | | |
 |---|---|
-| **Problem** | Backend wasn't serverless-compatible and the admin side needed live data. |
-| **Approach** | Rewrote the Node.js backend for Vercel: serverless routing, cached MongoDB connections, removed incompatible packages. Built a Chart.js admin dashboard, fixed Google Maps rendering, corrected HTTP semantics, added Nodemailer agreement emails and Expo push notifications. |
-| **Result** | Stable serverless platform with a working dashboard and reliable notifications. |
+| **`PROBLEM`** | Backend wasn't serverless-compatible; admin needed live data. |
+| **`APPROACH`** | Rewrote Node.js backend for Vercel (serverless routing, cached MongoDB connections, removed incompatible packages). Built Chart.js admin dashboard, fixed Google Maps issues, proper HTTP semantics, Nodemailer agreement emails and Expo push notifications. |
+| **`RESULT`** | Stable, serverless-ready platform with reliable notifications and a working admin dashboard. |
 
 </details>
 
@@ -110,224 +143,139 @@ Marketplace with a real-time Chart.js admin dashboard, automated agreement email
 
 | | |
 |---|---|
-| **Problem** | Needed a Flutter app that reliably syncs files/data, with an admin panel that's actually pleasant to use. |
-| **Approach** | Flutter client + Node.js/Vercel backend with MongoDB saving, local file management and auto-refresh. Animated admin panel with bcrypt auth; hardened deployment against connection drops, model re-registration and session bugs. |
-| **Result** | Smooth admin experience on a deployment built to stay stable under real usage. |
+| **`PROBLEM`** | Needed reliable file/data sync in Flutter, with an admin panel that's actually pleasant. |
+| **`APPROACH`** | Flutter client + Node.js/Vercel backend; MongoDB saving, local file management, auto-refresh. Animated bcrypt-secured admin panel, hardened against connection drops, model re-registration and session bugs. |
+| **`RESULT`** | Smooth admin experience on a deployment built to stay stable under real usage. |
 
 </details>
 
-<a id="what-i-build"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20MODULES&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7c3aed,100:ff2d95&height=3&width=100%25" width="100%"/>
+
+## 🧰 Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,flutter,dart,ts,js,firebase,tailwind,python,django,dotnet,cs,mysql,docker,git,github,azure,vercel,figma,vscode,androidstudio&perline=12&theme=dark" />
+</p>
 
 <table align="center" width="100%">
 <tr>
-<td width="25%" align="center">🌐<br/><b>Web Apps</b><br/><sub>Responsive, fast, production-ready</sub></td>
+<td width="50%" valign="top">
+
+```yaml
+frontend:
+  - React, Next.js, TypeScript
+  - Tailwind CSS, Bootstrap
+mobile:
+  - Flutter, React Native, Expo
+  - Firebase
+```
+
+</td>
+<td width="50%" valign="top">
+
+```yaml
+backend:
+  - Node.js, Express, Django, .NET MVC
+  - REST & GraphQL
+data_cloud:
+  - MongoDB Atlas, MySQL, SQL Server
+  - Vercel, Azure, Algolia
+```
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Zaibten&show_icons=true&theme=radical&bg_color=0d1117&border_color=00f5ff&title_color=00f5ff&icon_color=00ff9c&text_color=c9d1d9&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaibten&layout=compact&theme=radical&bg_color=0d1117&border_color=7c3aed&title_color=00f5ff&text_color=c9d1d9" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Zaibten&theme=radical&background=0d1117&ring=00f5ff&fire=ff2d95&currStreakLabel=00ff9c&border=7c3aed" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zaibten&theme=radical" height="170"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Zaibten&theme=radical" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zaibten&bg_color=0d1117&color=00f5ff&line=7c3aed&point=ff2d95&area=true&area_color=00f5ff&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7c3aed,100:ff2d95&height=3&width=100%25" width="100%"/>
+
+## 🧩 What I Build
+
+<table align="center" width="100%">
+<tr>
+<td width="25%" align="center">🌐<br/><b>Web Apps</b><br/><sub>Fast, responsive, production-ready</sub></td>
 <td width="25%" align="center">📱<br/><b>Mobile Apps</b><br/><sub>Flutter / React Native, one codebase</sub></td>
-<td width="25%" align="center">⚙️<br/><b>Backend & APIs</b><br/><sub>Secure, scalable REST / GraphQL</sub></td>
-<td width="25%" align="center">☁️<br/><b>Cloud & Deploy</b><br/><sub>Vercel, Azure, MongoDB Atlas</sub></td>
+<td width="25%" align="center">⚙️<br/><b>Backend & APIs</b><br/><sub>Secure, scalable REST/GraphQL</sub></td>
+<td width="25%" align="center">🤖<br/><b>AI Integrations</b><br/><sub>OpenAI-powered features</sub></td>
 </tr>
 </table>
 
-<a id="tech-stack"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20TECH_STACK&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
+## 🔄 Pipeline
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,flutter,dart,ts,js,html,css,tailwind,bootstrap,python,django,dotnet,csharp,cpp,mysql,figma,git,github,docker,vscode,androidstudio,azure&perline=9&theme=dark" />
-</p>
+```mermaid
+flowchart LR
+    A[🔍 Discovery] --> B[🗺️ Planning] --> C[🎨 Design] --> D[💻 Development] --> E[🧪 Testing] --> F[🚀 Deploy & Support]
+    style A fill:#0d1117,stroke:#00f5ff,color:#00f5ff
+    style B fill:#0d1117,stroke:#00f5ff,color:#00f5ff
+    style C fill:#0d1117,stroke:#7c3aed,color:#c9d1d9
+    style D fill:#0d1117,stroke:#7c3aed,color:#c9d1d9
+    style E fill:#0d1117,stroke:#ff2d95,color:#c9d1d9
+    style F fill:#0d1117,stroke:#00ff9c,color:#00ff9c
+```
 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
+## 🗂️ More Projects
 
-**Frontend** — `React` · `Next.js` · `React Native` · `TypeScript` · `Tailwind` · `Bootstrap`
+| | | |
+|---|---|---|
+| 🩻 **Anatomy Server** — Node · Express · MongoDB | 🛒 **Commerce + ERP/CRM** — .NET MVC | 🪖 **Helmet Detection** — Deep Learning · CV |
+| 🏪 **Supermart System** — C# · WinForms | 🚗 **Car-Pooling App** — Flutter · React | 🧬 **3D Anatomy App** — React Native · Node |
+| 📦 **Inventory Forecasting** — Django · Python | 🔍 **Review Scraper** — NLP · Python | 🖼️ **Picture Generator** — Flutter · OpenAI API |
+| 🏥 **Hospital Management** — Full-Stack | | |
 
-**Backend** — `Node.js` · `Express` · `Django` · `.NET MVC` · `REST & GraphQL`
+## 💼 Engagement
 
-</td>
-<td valign="top" width="50%">
-
-**Mobile** — `Flutter` · `React Native` · `Firebase` · `Expo`
-
-**Data & Cloud** — `MongoDB Atlas` · `MySQL` · `SQL Server` · `Vercel` · `Azure` · `Algolia`
-
-</td>
-</tr>
-</table>
-
-<a id="stats"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20SYSTEM_STATS&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Zaibten&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=00f5d4" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaibten&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Zaibten&hide_border=true&background=0d1117&ring=00f5d4&fire=7c3aed&currStreakLabel=00f5d4&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=7c3aed&dates=8b949e" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zaibten&bg_color=0d1117&color=00f5d4&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&title_color=00f5d4" width="100%"/>
-</p>
-
-<a id="how-i-work"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20PIPELINE&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="16.6%">🧭<br/><b>01 Discovery</b><br/><sub>Goals, users, constraints</sub></td>
-<td align="center" width="16.6%">🗺️<br/><b>02 Planning</b><br/><sub>Scope, stack, milestones</sub></td>
-<td align="center" width="16.6%">🎨<br/><b>03 Design</b><br/><sub>Wireframes & UI direction</sub></td>
-<td align="center" width="16.6%">💻<br/><b>04 Develop</b><br/><sub>Reviewed, incremental builds</sub></td>
-<td align="center" width="16.6%">🧪<br/><b>05 Test</b><br/><sub>Functional checks pre-handoff</sub></td>
-<td align="center" width="16.6%">🚀<br/><b>06 Deploy</b><br/><sub>Ship + docs + support</sub></td>
-</tr>
-</table>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2200&pause=800&color=7C3AED&background=0D111700&center=true&vCenter=true&width=700&lines=Transparent+communication+at+every+step.;No+surprises+%E2%80%94+just+steady+progress+toward+launch." />
-</div>
-
-<a id="more-projects"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20MORE_REPOS&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
-
-<table align="center">
-<tr>
-<td width="50%">
-
-**🩻 Anatomy Server** — `Node.js` `Express` `MongoDB`
-Backend for managing and serving anatomy data in real time.
-
-</td>
-<td width="50%">
-
-**🛒 Commerce + ERP/CRM** — `.NET MVC`
-eCommerce platform integrated with ERP and CRM tooling.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🪖 Helmet Detection** — `Deep Learning` `Computer Vision`
-Real-time helmet detection for workplace safety.
-
-</td>
-<td width="50%">
-
-**🏪 Supermart System** — `C#` `WinForms`
-Desktop app for supermarket inventory and operations.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🚗 Car-Pooling App** — `Flutter` `React`
-Cross-platform ride-sharing for daily commuters.
-
-</td>
-<td width="50%">
-
-**🧬 3D Anatomy Mobile** — `React Native` `Node.js`
-Interactive 3D anatomy exploration on mobile.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**📦 Inventory Forecasting** — `Django` `Python`
-Predicts stock needs to cut overstock and shortages.
-
-</td>
-<td width="50%">
-
-**🔍 Review Analysis Scraper** — `NLP` `Python`
-Aggregates and analyzes customer reviews from eCommerce sites.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🖼️ Picture Generator** — `Flutter` `Node.js` `OpenAI API`
-Mobile app generating images from text prompts.
-
-</td>
-<td width="50%">
-
-**🏥 Hospital Management** — `Full-Stack`
-Hospital resources, staff and patient records.
-
-</td>
-</tr>
-</table>
-
-<a id="why-me"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20WHY_ME&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
-
-<table align="center" width="100%">
-<tr>
-<td width="33%" align="center">🎯<br/><b>Outcome-Focused</b><br/><sub>Build toward the goal, not just the spec</sub></td>
-<td width="33%" align="center">🗣️<br/><b>Clear Communication</b><br/><sub>Regular updates, honest timelines</sub></td>
-<td width="33%" align="center">🧱<br/><b>Maintainable Code</b><br/><sub>Structured & documented</sub></td>
-</tr>
-<tr>
-<td width="33%" align="center">⚡<br/><b>End-to-End</b><br/><sub>DB design → UI polish → deployment</sub></td>
-<td width="33%" align="center">🔧<br/><b>Post-Launch Support</b><br/><sub>Fixes & iterations after handoff</sub></td>
-<td width="33%" align="center">🌍<br/><b>Cross-Platform</b><br/><sub>Web, iOS & Android, one engagement</sub></td>
-</tr>
-</table>
-
-<a id="engagement"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20ENGAGEMENT&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
-
-| Model | Best For |
+| Model | Best for |
 |---|---|
-| 📌 **Fixed Scope** | Well-defined projects with clear requirements and a set deliverable |
-| ⏱️ **Hourly / Ongoing** | Evolving products, maintenance, continuous feature work |
-| 🔁 **MVP Sprint** | Startups needing a working prototype fast, ready to demo or pitch |
-
-<a id="faq"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20FAQ&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
+| 📌 **Fixed Scope** | Well-defined projects with clear deliverables |
+| ⏱️ **Hourly / Ongoing** | Evolving products, maintenance, continuous features |
+| 🔁 **MVP Sprint** | Startups needing a demo-ready prototype fast |
 
 <details>
-<summary><b>How do we start working together?</b></summary>
+<summary><b>❓ FAQ</b></summary>
 <br/>
-Send a short note about what you're building — even a rough idea is fine. We'll scope it together before anything is scheduled or estimated.
+
+**How do we start?** Send a short note about what you're building — even a rough idea. We scope it together first.
+
+**Startups or established businesses?** Both. From marketplaces to internal tools to AI directories — idea to live product.
+
+**After launch?** I stay available for fixes, iterations and support.
+
+**Existing codebase?** Yes — e.g. the LabourHub backend rewrite stabilized existing code.
+
 </details>
 
-<details>
-<summary><b>Startups or established businesses?</b></summary>
-<br/>
-Both. Projects above range from marketplaces to internal tools to AI-powered directories — the common thread is taking something from idea to a live product.
-</details>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7c3aed,100:ff2d95&height=3&width=100%25" width="100%"/>
 
-<details>
-<summary><b>What happens after launch?</b></summary>
-<br/>
-I stay available for fixes, small iterations and support after handoff.
-</details>
-
-<details>
-<summary><b>Can you work with an existing codebase?</b></summary>
-<br/>
-Yes — the LabourHub backend rewrite is an example of taking over and stabilizing existing code.
-</details>
-
-<a id="contact"></a>
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2e1065,100:0d1117&height=90&section=header&text=%2F%2F%20CONTACT&fontSize=28&fontColor=00f5d4&animation=twinkling" width="100%"/>
+## 📬 Contact
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00F5D4&background=0D111700&center=true&vCenter=true&width=750&lines=%24+have+a+project+in+mind%3F;%24+let%27s+talk+about+what+you%27re+building.;%24+reply+time%3A+%3C24h+_" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00F5FF&background=0D111700&center=true&vCenter=true&width=750&lines=%3E+have+a+project+in+mind%3F;%3E+let's+talk+about+what+you're+building.;%3E+avg+response+time%3A+%3C+24h" />
 
 <br/>
 
-[![Email Me](https://img.shields.io/badge/%E2%9A%A1_START_A_PROJECT-EMAIL_ME-00f5d4?style=for-the-badge&labelColor=0d1117)](mailto:muzamilkhanofficials@gmail.com)
+[![Email Me](https://img.shields.io/badge/%E2%9A%A1_START_A_PROJECT-EMAIL_ME-00f5ff?style=for-the-badge&labelColor=0d1117)](mailto:muzamilkhanofficials@gmail.com)
 
-<br/><br/>
+<br/>
 
 <a href="mailto:muzamilkhanofficials@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://wa.me/923363506933"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
@@ -338,8 +286,8 @@ Yes — the LabourHub backend rewrite is an example of taking over and stabilizi
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=7C3AED&background=0D111700&center=true&vCenter=true&width=500&lines=%2F%2F+%E2%80%94+Muzamil+Khan;%2F%2F+session+closed.+connection+open." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1200&color=7C3AED&background=0D111700&center=true&vCenter=true&width=500&lines=%2F%2F+%E2%80%94+Muzamil+Khan;%2F%2F+build.+ship.+iterate." />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2e1065,100:00f5d4&height=160&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f5ff,50:0b2a3a,100:0d1117&height=160&section=footer" width="100%"/>

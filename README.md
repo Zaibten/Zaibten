@@ -270,7 +270,7 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 
 <div align="center"><img src="./neural.svg" width="100%"/></div>
 
-<p align="center"><i>Pinned live from GitHub.</i></p>
+<p align="center"><i>Selected repositories from GitHub.</i></p>
 
 <p align="center">
 <a href="https://github.com/Zaibten/Face-Trace-Criminal-Sketch-AI-System"><img width="49%" src="./pins/Face-Trace-Criminal-Sketch-AI-System.svg"/></a>

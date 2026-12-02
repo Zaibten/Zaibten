@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Muzamil Khan — AI core banner"/>
+<img src="./banner.svg" width="100%" alt="Muzamil Khan — AI core banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=00F5FF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=%3E%20boot%20sequence%20complete%20%E2%9C%94;%3E%20hello%20human.%20I%20am%20MZ-BOT%2C%20Muzamil%27s%20AI%20core.;%3E%20mission%3A%20turn%20ideas%20into%20live%2C%20shipped%20software;%3E%20scanning%20repositories%20...%2031%20found%20%C2%B7%20all%20systems%20GO"/>
 
@@ -15,17 +15,20 @@
 <a href="#-about">ABOUT</a> · <a href="#-experience">EXPERIENCE</a> · <a href="#-tech-arsenal">STACK</a> · <a href="#-featured-products">PRODUCTS</a> · <a href="#-ai-lab">AI LAB</a> · <a href="#-services">SERVICES</a> · <a href="#-telemetry">STATS</a> · <a href="#-contact">CONTACT</a>
 </p>
 
-<img src="./assets/metrics.svg" width="100%"/>
+<img src="./metrics.svg" width="100%"/>
+
+<img src="./marquee.svg" width="100%"/>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-about"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=01%20//%20ABOUT&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>cat about.md</code></sub></p>
+<img src="./hdr-01.svg" width="100%"/>
 
-<div align="center"><img src="./assets/terminal.svg" width="100%"/></div>
+<div align="center"><img src="./terminal.svg" width="100%"/>
+<br/><br/>
+<img src="./chat.svg" width="100%"/></div>
 
 <br/>
 
@@ -63,13 +66,12 @@ I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who buil
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-experience"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=02%20//%20EXPERIENCE&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>git log --career</code></sub></p>
+<img src="./hdr-02.svg" width="100%"/>
 
-<div align="center"><img src="./assets/timeline.svg" width="100%"/></div>
+<div align="center"><img src="./timeline.svg" width="100%"/></div>
 
 | Period | Role | Organization |
 |:--|:--|:--|
@@ -81,14 +83,15 @@ I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who buil
 
 **Education:** BS Computer Science, Karachi Institute of Economics & Technology (2020–2025) &nbsp;·&nbsp; **Languages:** Urdu (native), English (B2)
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-tech-arsenal"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=03%20//%20TECH%20ARSENAL&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>run skills.sh</code></sub></p>
+<img src="./hdr-03.svg" width="100%"/>
 
 <div align="center">
-<img src="./assets/skills.svg" width="100%"/>
+<img src="./skills.svg" width="100%"/>
+<br/><br/>
+<img src="./radar.svg" width="100%"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,flutter,dart,ts,js,python,django,firebase,tailwind,bootstrap,dotnet,cs,cpp,mysql,docker,git,github,azure,vercel,figma,androidstudio,vscode&perline=13&theme=dark"/>
 </div>
@@ -104,11 +107,10 @@ I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who buil
 | **Data** | `MongoDB Atlas` · `MySQL` · `SQL Server` · `Firebase` · `Algolia` |
 | **Cloud & Tools** | `Vercel` · `Azure` · `Docker` · `Git/GitHub` · `Figma` · `Nodemailer` · `Chart.js` |
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-featured-products"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=04%20//%20FEATURED%20PRODUCTS&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>curl -I status --live</code></sub></p>
+<img src="./hdr-04.svg" width="100%"/>
 
 <p align="center"><i>Deployed, running, and used. Not mockups.</i></p>
 
@@ -183,11 +185,12 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 
 </details>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-ai-lab"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=05%20//%20AI%20LAB&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>ls ~/repos/ai</code></sub></p>
+<img src="./hdr-05.svg" width="100%"/>
+
+<div align="center"><img src="./neural.svg" width="100%"/></div>
 
 <p align="center"><i>Pinned live from GitHub.</i></p>
 
@@ -204,10 +207,9 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <a href="https://github.com/Zaibten/VirtueMod-MERN-WebApplication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=VirtueMod-MERN-WebApplication&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
 </p>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=06%20//%20SYSTEMS%20%26%20APPS&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>ls ~/repos/products</code></sub></p>
+<img src="./hdr-06.svg" width="100%"/>
 
 <p align="center">
 <a href="https://github.com/Zaibten/Code-Sync"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Code-Sync&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
@@ -245,11 +247,10 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 
 <p align="center"><a href="https://github.com/Zaibten?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-%E2%86%92-00f5ff?style=for-the-badge&labelColor=05070d"/></a></p>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-services"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=07%20//%20SERVICES&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>man services</code></sub></p>
+<img src="./hdr-07.svg" width="100%"/>
 
 <table align="center" width="100%">
 <tr>
@@ -294,11 +295,10 @@ flowchart LR
 |:--:|:--:|:--:|:--:|
 | Build toward the goal, not just the spec | Regular updates, honest timelines | Structured, documented, handoff-ready | Fixes and iterations after delivery |
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-telemetry"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=08%20//%20TELEMETRY&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>github --stats Zaibten</code></sub></p>
+<img src="./hdr-08.svg" width="100%"/>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Zaibten&show_icons=true&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&icon_color=ff2d95&text_color=9fb3c8&count_private=true"/>
@@ -316,11 +316,10 @@ flowchart LR
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zaibten&bg_color=05070d&color=00f5ff&line=7c3aed&point=ff2d95&area=true&area_color=00f5ff&hide_border=true&custom_title=Contribution%20Signal" width="100%"/>
 </p>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-faq"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=09%20//%20FAQ&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>help --faq</code></sub></p>
+<img src="./hdr-09.svg" width="100%"/>
 
 <details>
 <summary><b>How do we start working together?</b></summary>
@@ -347,11 +346,10 @@ flowchart LR
 <br/>I stay available for fixes, small iterations and support instead of disappearing after handoff.
 </details>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 <a id="-contact"></a>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=00f5ff&height=70&section=header&text=10%20//%20CONTACT&fontSize=30&fontColor=00f5ff&fontAlignY=60&animation=fadeIn" width="100%"/>
-<p align="center"><sub><code>ping muzamil</code></sub></p>
+<img src="./hdr-10.svg" width="100%"/>
 
 <div align="center">
 
@@ -374,4 +372,4 @@ flowchart LR
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f5ff,50:0b2a3a,100:05070d&height=140&section=footer" width="100%"/>
+<img src="./footer.svg" width="100%"/>

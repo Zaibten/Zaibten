@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Muzamil Khan — AI core banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=00F5FF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=%3E%20boot%20sequence%20complete%20%E2%9C%94;%3E%20hello%20human.%20I%20am%20MZ-BOT%2C%20Muzamil%27s%20AI%20core.;%3E%20mission%3A%20turn%20ideas%20into%20live%2C%20shipped%20software;%3E%20scanning%20repositories%20...%2031%20found%20%C2%B7%20all%20systems%20GO"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=00F5FF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=%3E%20boot%20sequence%20complete%20%E2%9C%94;%3E%20hello%20human.%20I%20am%20MZ-BOT%2C%20Muzamil%27s%20AI%20core.;%3E%20mission%3A%20turn%20ideas%20into%20live%2C%20shipped%20software;%3E%20stack%3A%20.NET%20%C2%B7%20C%23%20%C2%B7%20React%20%C2%B7%20Node%20%C2%B7%20Flutter%20%C2%B7%20AI;%3E%20scanning%20repositories%20...%20150%2B%20found%20%C2%B7%20all%20systems%20GO"/>
 
 <p>
 <a href="mailto:muzamilkhanofficials@gmail.com"><img src="https://img.shields.io/badge/%E2%9A%A1_HIRE_ME-OPEN_TO_WORK-00f5ff?style=for-the-badge&labelColor=05070d"/></a>
@@ -12,7 +12,14 @@
 </p>
 
 <p>
-<a href="#-about">ABOUT</a> · <a href="#-experience">EXPERIENCE</a> · <a href="#-tech-arsenal">STACK</a> · <a href="#-featured-products">PRODUCTS</a> · <a href="#-client-work">CLIENTS</a> · <a href="#-ai-lab">AI LAB</a> · <a href="#-project-universe">150 REPOS</a> · <a href="#-services">SERVICES</a> · <a href="#-telemetry">STATS</a> · <a href="#-contact">CONTACT</a>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET_MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/150%2B_REPOS-00f5ff?style=for-the-badge&labelColor=05070d&logo=github"/>
+</p>
+
+<p>
+<a href="#-about">ABOUT</a> · <a href="#-experience">EXPERIENCE</a> · <a href="#-tech-arsenal">STACK</a> · <a href="#-dotnet">.NET</a> · <a href="#-featured-products">PRODUCTS</a> · <a href="#-client-work">CLIENTS</a> · <a href="#-ai-lab">AI LAB</a> · <a href="#-project-universe">150+ REPOS</a> · <a href="#-services">SERVICES</a> · <a href="#-telemetry">STATS</a> · <a href="#-contact">CONTACT</a>
 </p>
 
 <img src="./metrics.svg" width="100%"/>
@@ -32,7 +39,7 @@
 
 <br/>
 
-I've delivered **150+ client projects** across healthcare, law enforcement, retail, education, food, textile and AI. I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who builds software products end to end: database design, APIs, web and mobile clients, cloud deployment and post-launch support. I hold a **BS in Computer Science** from KIET (2020–2025) and focus on shipping products with global reach, with a growing emphasis on **AI agents, voice AI and generative media**.
+I've delivered **150+ client projects** across healthcare, law enforcement, retail, education, food, textile and AI. I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who builds software products end to end: database design, APIs, web and mobile clients, cloud deployment and post-launch support. I hold a **BS in Computer Science** from KIET (2020–2025) and have a **strong command of .NET and C#** (ASP.NET MVC, WinForms, SQL Server) alongside a modern **React / Node.js / Flutter** stack, with a growing emphasis on **AI agents, voice AI and generative media**.
 
 <table align="center" width="100%">
 <tr>
@@ -48,6 +55,7 @@ I've delivered **150+ client projects** across healthcare, law enforcement, reta
 <td width="33%" valign="top">
 
 #### 🌱 Currently deepening
+- .NET / ASP.NET Core & C# architecture
 - Agentic workflows & automation
 - Serverless architecture on Vercel
 - Flutter performance & animation
@@ -59,6 +67,7 @@ I've delivered **150+ client projects** across healthcare, law enforcement, reta
 #### 🤝 Open to
 - Full-time / remote roles
 - Freelance & fixed-scope builds
+- .NET & C# application development
 - MVP sprints for startups
 - Taking over & stabilizing codebases
 
@@ -93,19 +102,63 @@ I've delivered **150+ client projects** across healthcare, law enforcement, reta
 <br/><br/>
 <img src="./radar.svg" width="100%"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,flutter,dart,ts,js,python,django,firebase,tailwind,bootstrap,dotnet,cs,cpp,mysql,docker,git,github,azure,vercel,figma,androidstudio,vscode&perline=13&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=dotnet,cs,react,nextjs,nodejs,express,mongodb,flutter,dart,ts,js,python,django,firebase,tailwind,bootstrap,cpp,mysql,docker,git,github,azure,vercel,figma,androidstudio,vscode&perline=13&theme=dark"/>
 </div>
 
 <br/>
 
 | 🧩 Layer | ⚙️ Technologies |
 |:--|:--|
+| **.NET / C#** ⭐ | `C#` · `.NET` · `ASP.NET MVC` · `WinForms` · `Entity Framework` · `SQL Server` · `LINQ` |
 | **Frontend** | `React` · `Next.js` · `TypeScript` · `Tailwind CSS` · `Bootstrap` |
 | **Mobile** | `Flutter` · `Dart` · `React Native` · `Expo` · `Firebase` |
-| **Backend** | `Node.js` · `Express` · `Django` · `.NET MVC` · `REST` · `GraphQL` |
+| **Backend** | `.NET MVC` · `Node.js` · `Express` · `Django` · `REST` · `GraphQL` |
 | **AI / ML** | `OpenAI API` · `Voice agents` · `Computer Vision` · `NLP` · `Jupyter` · `Python` |
-| **Data** | `MongoDB Atlas` · `MySQL` · `SQL Server` · `Firebase` · `Algolia` |
-| **Cloud & Tools** | `Vercel` · `Azure` · `Docker` · `Git/GitHub` · `Figma` · `Nodemailer` · `Chart.js` |
+| **Data** | `SQL Server` · `MongoDB Atlas` · `MySQL` · `Firebase` · `Algolia` |
+| **Cloud & Tools** | `Azure` · `Vercel` · `Docker` · `Git/GitHub` · `Figma` · `Nodemailer` · `Chart.js` |
+
+<img src="./divider.svg" width="100%"/>
+
+<a id="-dotnet"></a>
+
+<h2 align="center">🟣 .NET SPOTLIGHT</h2>
+
+<p align="center"><i>My foundation. I started professionally as a .NET intern (2022 and 2023) and still reach for C# when a project needs structure, type safety and long-term maintainability.</i></p>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=dotnet,cs,azure,visualstudio&theme=dark&perline=4"/>
+</div>
+
+<br/>
+
+<table align="center" width="100%">
+<tr>
+<td width="33%" valign="top" align="center">🏛️<br/><b>ASP.NET MVC</b><br/><sub>Layered web apps, controllers, Razor views, role-based access</sub></td>
+<td width="33%" valign="top" align="center">🖥️<br/><b>C# Desktop (WinForms)</b><br/><sub>Hospital, blood bank and supermart management systems</sub></td>
+<td width="33%" valign="top" align="center">🗄️<br/><b>SQL Server + EF</b><br/><sub>Relational design, queries, stored procedures, reporting</sub></td>
+</tr>
+</table>
+
+| 🟣 .NET / C# project | What it does | Repo |
+|:--|:--|:--|
+| **Inventory Management (ASP.NET + C#)** | Web-based inventory system built on ASP.NET MVC | [View](https://github.com/Zaibten/InventoryManagementSystemIn-ASP.net-CSharp) |
+| **DOW Hospital Management (WinForms)** | Desktop hospital management system in C# / .NET | [View](https://github.com/Zaibten/DOWHospitalManagementSystem-InWinformC-.net) |
+| **Supermart Management (WinForms)** | Desktop POS and supermarket management in C# | [View](https://github.com/Zaibten/SupermartManagementSystem-CSharpWinform) |
+| **Blood Bank System (WinForms)** | Donor, stock and request management in C# | [View](https://github.com/Zaibten/BloodBankSystem-InCSharpWinformApplication) |
+| **Tic-Tac-Toe (Console C#)** | Console game showing core C# and OOP fundamentals | [View](https://github.com/Zaibten/Tic-Tac-Toe-Game-In-Console-C-Sharp) |
+
+<details>
+<summary><b>🟣 Why .NET is still in my toolbox</b></summary>
+<br/>
+
+| | |
+|:--|:--|
+| **STRENGTH** | Strongly typed, structured code that stays maintainable as a project grows. |
+| **FIT** | Internal business tools, admin systems, management software and enterprise-style back offices. |
+| **PAIRING** | .NET back ends combine well with React or Flutter clients, and with SQL Server or Azure for deployment. |
+| **TRACK RECORD** | Two .NET internships (2022, 2023), several C# systems in the repos above, and .NET MVC in daily client work. |
+
+</details>
 
 <img src="./divider.svg" width="100%"/>
 
@@ -202,10 +255,10 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 | 🏭 **Textile & labour** | Location-based labour hiring: mobile app, industry dashboard, server | [Mobile](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry) · [Dashboard](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Dashboard) · [Server](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Server) |
 | 💄 **Beauty & wellness** | Multi-salon platform on Vercel, admin panel, AI skincare recommendations, email service | [Salon](https://github.com/Zaibten/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase) · [Panel](https://github.com/Zaibten/Multi-Saloon-Panel) · [Admin](https://github.com/Zaibten/Glam-The-Girl-Admin-Panel) · [Skincare AI](https://github.com/Zaibten/Saloon-Webview-For-Skincare-Recommandation) |
 | 🍽️ **Food & hospitality** | Food ordering with customer, restaurant and admin sides plus server | [Customer](https://github.com/Zaibten/Zaibten-Food-Order-Management-System) · [Restaurant](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Restaurent-Side) · [Admin](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Admin-Panel) · [Server](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Server-Side) |
-| 🏪 **Retail & inventory** | POS and inventory systems, e-commerce with ERP/CRM admin, AI-assisted inventory | [Next.js + Supabase POS](https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase) · [E-commerce ERP/CRM](https://github.com/Zaibten/Ecommerce-Website-With-Admin-Panel-Of-ERP-CRM) · [AI Inventory](https://github.com/Zaibten/AI-Inventory-Management-Django-Python) |
+| 🏪 **Retail & inventory** | POS and inventory systems (incl. ASP.NET + C#), e-commerce with ERP/CRM admin, AI-assisted inventory | [Next.js + Supabase POS](https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase) · [ASP.NET Inventory](https://github.com/Zaibten/InventoryManagementSystemIn-ASP.net-CSharp) · [E-commerce ERP/CRM](https://github.com/Zaibten/Ecommerce-Website-With-Admin-Panel-Of-ERP-CRM) · [AI Inventory](https://github.com/Zaibten/AI-Inventory-Management-Django-Python) |
 | 🎓 **Education & hiring** | AI interviewer platforms (web + Flutter), school management, FYP portal | [Skillsync](https://github.com/Zaibten/Skillsync-Interviewer) · [AI Interviewer](https://github.com/Zaibten/Zaibten-AI-Interviewer) · [School (RN)](https://github.com/Zaibten/School-Management-System-React-Native) · [FYP Portal](https://github.com/Zaibten/Final-Year-Project-Portfolio-Website) |
 | 💬 **Communication** | Real-time video conferencing, Bluetooth chat | [Confera](https://github.com/Zaibten/Confera-MERN-Conference-Application) · [SyncMeet Server](https://github.com/Zaibten/SyncMeet-Server) · [Bluetooth Chat](https://github.com/Zaibten/Zaibten-Bluetooth-Chat-Application) |
-| 🧬 **Health & learning** | 3D anatomy learning app with admin, health assistant, hospital systems | [Anatomy App](https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo) · [Server](https://github.com/Zaibten/Anatomy-Server-Code-NodeJS-Express-Mongo) · [Admin](https://github.com/Zaibten/Anatomy-Admin-Panel-using-Nodejs) |
+| 🧬 **Health & learning** | 3D anatomy learning app with admin, health assistant, hospital systems (incl. C# WinForms) | [Anatomy App](https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo) · [Server](https://github.com/Zaibten/Anatomy-Server-Code-NodeJS-Express-Mongo) · [Admin](https://github.com/Zaibten/Anatomy-Admin-Panel-using-Nodejs) · [DOW Hospital (.NET)](https://github.com/Zaibten/DOWHospitalManagementSystem-InWinformC-.net) |
 | 🔥 **Safety & vision AI** | Real-time fire detection, helmet detection, face-recognition attendance | [Fire](https://github.com/Zaibten/Real-Time-Fire-Detection-System) · [Helmet](https://github.com/Zaibten/Helmet-Detection-Using-Machine-Learning-Deep-Learning) · [Attendance](https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization) |
 | 📊 **Data & analytics** | Review scraping and analysis, crime-news NLP, price prediction models | [Scraper](https://github.com/Zaibten/Zaibten-Customer-Reviews-Analysis-Scrapper) · [Flask Analysis](https://github.com/Zaibten/Customer-Review-Analysis-Flask-Application) · [Crime NLP](https://github.com/Zaibten/Crime-News-AI-NLP-Machine-Learning) |
 
@@ -277,14 +330,12 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <a href="https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Attendance-Management-System-In-React-Firebase-Using-Face-Recognization&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
 </p>
 
-
-
 <img src="./divider.svg" width="100%"/>
 
 <a id="-project-universe"></a>
 <img src="./hdr-08.svg" width="100%"/>
 
-<p align="center"><i>All 150 public repositories, one cell each, colored by category.</i></p>
+<p align="center"><i>150+ public repositories, one cell each, colored by category.</i></p>
 
 <div align="center">
 <img src="./wall.svg" width="100%"/>
@@ -360,7 +411,7 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 
 </details>
 
-<p align="center"><a href="https://github.com/Zaibten?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_150_REPOSITORIES-%E2%86%92-00f5ff?style=for-the-badge&labelColor=05070d"/></a></p>
+<p align="center"><a href="https://github.com/Zaibten?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_150%2B_REPOSITORIES-%E2%86%92-00f5ff?style=for-the-badge&labelColor=05070d"/></a></p>
 
 <img src="./divider.svg" width="100%"/>
 
@@ -376,13 +427,16 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <td width="25%" align="center" valign="top">🌐<br/><b>Web Applications</b><br/><sub>React, Next.js, dashboards, admin panels, marketplaces</sub></td>
 <td width="25%" align="center" valign="top">📱<br/><b>Mobile Apps</b><br/><sub>Flutter &amp; React Native, one codebase for iOS + Android</sub></td>
 <td width="25%" align="center" valign="top">⚙️<br/><b>Backend &amp; APIs</b><br/><sub>Node/Express, REST, auth, MongoDB, serverless</sub></td>
-<td width="25%" align="center" valign="top">🤖<br/><b>AI Integrations</b><br/><sub>Agents, voice AI, OpenAI, image &amp; video generation</sub></td>
+<td width="25%" align="center" valign="top">🟣<br/><b>.NET Development</b><br/><sub>C#, ASP.NET MVC, WinForms, SQL Server, enterprise-style systems</sub></td>
 </tr>
 <tr>
+<td width="25%" align="center" valign="top">🤖<br/><b>AI Integrations</b><br/><sub>Agents, voice AI, OpenAI, image &amp; video generation</sub></td>
 <td width="25%" align="center" valign="top">☁️<br/><b>Cloud Deployment</b><br/><sub>Vercel, Azure, MongoDB Atlas, CI-friendly setups</sub></td>
 <td width="25%" align="center" valign="top">🔧<br/><b>Codebase Rescue</b><br/><sub>Take over, stabilize, refactor, document</sub></td>
 <td width="25%" align="center" valign="top">🎓<br/><b>FYP &amp; Custom Projects</b><br/><sub>Source code, documentation, viva support</sub></td>
-<td width="25%" align="center" valign="top">📈<br/><b>Automation</b><br/><sub>Bots, scrapers, workflows, trading EAs (MQL5)</sub></td>
+</tr>
+<tr>
+<td colspan="4" align="center" valign="top">📈<br/><b>Automation</b><br/><sub>Bots, scrapers, workflows, trading EAs (MQL5)</sub></td>
 </tr>
 </table>
 
@@ -460,7 +514,12 @@ flowchart LR
 
 <details>
 <summary><b>How many projects have you delivered?</b></summary>
-<br/>150+ client projects across healthcare, law enforcement, retail, education, food, textile and AI. The public repositories above are a sample of that work.
+<br/>150+ client projects across healthcare, law enforcement, retail, education, food, textile and AI. The public repositories above (150+) are a sample of that work.
+</details>
+
+<details>
+<summary><b>Do you work with .NET and C#?</b></summary>
+<br/>Yes, it's one of my strongest areas. I started professionally with two .NET internships (2022 and 2023) and have built ASP.NET MVC and C# WinForms systems for inventory, hospital, supermart and blood bank management. See the .NET Spotlight above.
 </details>
 
 <details>

@@ -272,16 +272,16 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <p align="center"><i>Pinned live from GitHub.</i></p>
 
 <p align="center">
-<a href="https://github.com/Zaibten/Face-Trace-Criminal-Sketch-AI-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Face-Trace-Criminal-Sketch-AI-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/DapeMotion-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=DapeMotion-AI&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Face-Trace-Criminal-Sketch-AI-System"><img width="49%" src="./pins/Face-Trace-Criminal-Sketch-AI-System.svg"/></a>
+<a href="https://github.com/Zaibten/DapeMotion-AI"><img width="49%" src="./pins/DapeMotion-AI.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Zaibten-AI-Agents"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-AI-Agents&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Zaibten-Voice-Agent-Backend"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Voice-Agent-Backend&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Zaibten-AI-Agents"><img width="49%" src="./pins/Zaibten-AI-Agents.svg"/></a>
+<a href="https://github.com/Zaibten/Zaibten-Voice-Agent-Backend"><img width="49%" src="./pins/Zaibten-Voice-Agent-Backend.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Smart-AI-Tool-Mern-Stack-Web-Application"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Smart-AI-Tool-Mern-Stack-Web-Application&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/VirtueMod-MERN-WebApplication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=VirtueMod-MERN-WebApplication&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Smart-AI-Tool-Mern-Stack-Web-Application"><img width="49%" src="./pins/Smart-AI-Tool-Mern-Stack-Web-Application.svg"/></a>
+<a href="https://github.com/Zaibten/VirtueMod-MERN-WebApplication"><img width="49%" src="./pins/VirtueMod-MERN-WebApplication.svg"/></a>
 </p>
 
 <img src="./divider.svg" width="100%"/>
@@ -289,45 +289,45 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <img src="./hdr-07.svg" width="100%"/>
 
 <p align="center">
-<a href="https://github.com/Zaibten/Code-Sync"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Code-Sync&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Smart-Labor-Hiring-Management-System-for-Textile-Industry&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Code-Sync"><img width="49%" src="./pins/Code-Sync.svg"/></a>
+<a href="https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry"><img width="49%" src="./pins/Smart-Labor-Hiring-Management-System-for-Textile-Industry.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Story-Teller-Flutter-Nodejs-Mobile-Application"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Story-Teller-Flutter-Nodejs-Mobile-Application&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Sign-Language-Detection-React-Python-Application"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Sign-Language-Detection-React-Python-Application&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Story-Teller-Flutter-Nodejs-Mobile-Application"><img width="49%" src="./pins/Story-Teller-Flutter-Nodejs-Mobile-Application.svg"/></a>
+<a href="https://github.com/Zaibten/Sign-Language-Detection-React-Python-Application"><img width="49%" src="./pins/Sign-Language-Detection-React-Python-Application.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Gold-Scalping-Trading-Bot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Gold-Scalping-Trading-Bot&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Pharmacy-Wholeseller-Supplier-Management-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Pharmacy-Wholeseller-Supplier-Management-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Gold-Scalping-Trading-Bot"><img width="49%" src="./pins/Gold-Scalping-Trading-Bot.svg"/></a>
+<a href="https://github.com/Zaibten/Pharmacy-Wholeseller-Supplier-Management-System"><img width="49%" src="./pins/Pharmacy-Wholeseller-Supplier-Management-System.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/3D-Modern-Marketing-Website"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=3D-Modern-Marketing-Website&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase"><img width="49%" src="./pins/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase.svg"/></a>
+<a href="https://github.com/Zaibten/3D-Modern-Marketing-Website"><img width="49%" src="./pins/3D-Modern-Marketing-Website.svg"/></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Zaibten/Zaibten-Police-Management-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Police-Management-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Skillsync-Interviewer"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Skillsync-Interviewer&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Zaibten-Police-Management-System"><img width="49%" src="./pins/Zaibten-Police-Management-System.svg"/></a>
+<a href="https://github.com/Zaibten/Skillsync-Interviewer"><img width="49%" src="./pins/Skillsync-Interviewer.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Zaibten-Food-Order-Management-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Food-Order-Management-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Confera-MERN-Conference-Application"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Confera-MERN-Conference-Application&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Zaibten-Food-Order-Management-System"><img width="49%" src="./pins/Zaibten-Food-Order-Management-System.svg"/></a>
+<a href="https://github.com/Zaibten/Confera-MERN-Conference-Application"><img width="49%" src="./pins/Confera-MERN-Conference-Application.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Real-Time-Fire-Detection-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Real-Time-Fire-Detection-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Inventory-Management-System-In-Nextjs-and-Supabase&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Real-Time-Fire-Detection-System"><img width="49%" src="./pins/Real-Time-Fire-Detection-System.svg"/></a>
+<a href="https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase"><img width="49%" src="./pins/Inventory-Management-System-In-Nextjs-and-Supabase.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Car-Pooling-Application-Using-Flutter-React"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Car-Pooling-Application-Using-Flutter-React&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo"><img width="49%" src="./pins/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo.svg"/></a>
+<a href="https://github.com/Zaibten/Car-Pooling-Application-Using-Flutter-React"><img width="49%" src="./pins/Car-Pooling-Application-Using-Flutter-React.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/Helmet-Detection-Using-Machine-Learning-Deep-Learning"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Helmet-Detection-Using-Machine-Learning-Deep-Learning&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Zaibten-Customer-Reviews-Analysis-Scrapper"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Customer-Reviews-Analysis-Scrapper&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Helmet-Detection-Using-Machine-Learning-Deep-Learning"><img width="49%" src="./pins/Helmet-Detection-Using-Machine-Learning-Deep-Learning.svg"/></a>
+<a href="https://github.com/Zaibten/Zaibten-Customer-Reviews-Analysis-Scrapper"><img width="49%" src="./pins/Zaibten-Customer-Reviews-Analysis-Scrapper.svg"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/Zaibten/PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
-<a href="https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Attendance-Management-System-In-React-Firebase-Using-Face-Recognization&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI"><img width="49%" src="./pins/PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI.svg"/></a>
+<a href="https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization"><img width="49%" src="./pins/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization.svg"/></a>
 </p>
 
 <img src="./divider.svg" width="100%"/>

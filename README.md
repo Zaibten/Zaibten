@@ -12,7 +12,7 @@
 </p>
 
 <p>
-<a href="#-about">ABOUT</a> · <a href="#-experience">EXPERIENCE</a> · <a href="#-tech-arsenal">STACK</a> · <a href="#-featured-products">PRODUCTS</a> · <a href="#-ai-lab">AI LAB</a> · <a href="#-services">SERVICES</a> · <a href="#-telemetry">STATS</a> · <a href="#-contact">CONTACT</a>
+<a href="#-about">ABOUT</a> · <a href="#-experience">EXPERIENCE</a> · <a href="#-tech-arsenal">STACK</a> · <a href="#-featured-products">PRODUCTS</a> · <a href="#-client-work">CLIENTS</a> · <a href="#-ai-lab">AI LAB</a> · <a href="#-project-universe">150 REPOS</a> · <a href="#-services">SERVICES</a> · <a href="#-telemetry">STATS</a> · <a href="#-contact">CONTACT</a>
 </p>
 
 <img src="./metrics.svg" width="100%"/>
@@ -32,7 +32,7 @@
 
 <br/>
 
-I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who builds software products end to end: database design, APIs, web and mobile clients, cloud deployment and post-launch support. I hold a **BS in Computer Science** from KIET (2020–2025) and focus on shipping products with global reach, with a growing emphasis on **AI agents, voice AI and generative media**.
+I've delivered **150+ client projects** across healthcare, law enforcement, retail, education, food, textile and AI. I'm **Muzamil Khan**, a full-stack developer from **Karachi, Pakistan** who builds software products end to end: database design, APIs, web and mobile clients, cloud deployment and post-launch support. I hold a **BS in Computer Science** from KIET (2020–2025) and focus on shipping products with global reach, with a growing emphasis on **AI agents, voice AI and generative media**.
 
 <table align="center" width="100%">
 <tr>
@@ -187,8 +187,32 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 
 <img src="./divider.svg" width="100%"/>
 
-<a id="-ai-lab"></a>
+<a id="-client-work"></a>
 <img src="./hdr-05.svg" width="100%"/>
+
+<p align="center"><b>150+ client projects delivered</b> across industries. <i>The public repos below are a sample of that work.</i></p>
+
+<div align="center"><img src="./clients.svg" width="100%"/></div>
+
+<br/>
+
+| Industry | What I built | Repos |
+|:--|:--|:--|
+| 🚔 **Law enforcement** | Police management system: web dashboard, server and mobile app | [Web](https://github.com/Zaibten/Zaibten-Police-Management-System) · [Server](https://github.com/Zaibten/Zaibten-Police-Server) · [Mobile](https://github.com/Zaibten/Zaibten-Police-Management-Mobile-Application) · [PMS](https://github.com/Zaibten/PMS-Server-Configuration) |
+| 🏭 **Textile & labour** | Location-based labour hiring: mobile app, industry dashboard, server | [Mobile](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry) · [Dashboard](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Dashboard) · [Server](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Server) |
+| 💄 **Beauty & wellness** | Multi-salon platform on Vercel, admin panel, AI skincare recommendations, email service | [Salon](https://github.com/Zaibten/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase) · [Panel](https://github.com/Zaibten/Multi-Saloon-Panel) · [Admin](https://github.com/Zaibten/Glam-The-Girl-Admin-Panel) · [Skincare AI](https://github.com/Zaibten/Saloon-Webview-For-Skincare-Recommandation) |
+| 🍽️ **Food & hospitality** | Food ordering with customer, restaurant and admin sides plus server | [Customer](https://github.com/Zaibten/Zaibten-Food-Order-Management-System) · [Restaurant](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Restaurent-Side) · [Admin](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Admin-Panel) · [Server](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Server-Side) |
+| 🏪 **Retail & inventory** | POS and inventory systems, e-commerce with ERP/CRM admin, AI-assisted inventory | [Next.js + Supabase POS](https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase) · [E-commerce ERP/CRM](https://github.com/Zaibten/Ecommerce-Website-With-Admin-Panel-Of-ERP-CRM) · [AI Inventory](https://github.com/Zaibten/AI-Inventory-Management-Django-Python) |
+| 🎓 **Education & hiring** | AI interviewer platforms (web + Flutter), school management, FYP portal | [Skillsync](https://github.com/Zaibten/Skillsync-Interviewer) · [AI Interviewer](https://github.com/Zaibten/Zaibten-AI-Interviewer) · [School (RN)](https://github.com/Zaibten/School-Management-System-React-Native) · [FYP Portal](https://github.com/Zaibten/Final-Year-Project-Portfolio-Website) |
+| 💬 **Communication** | Real-time video conferencing, Bluetooth chat | [Confera](https://github.com/Zaibten/Confera-MERN-Conference-Application) · [SyncMeet Server](https://github.com/Zaibten/SyncMeet-Server) · [Bluetooth Chat](https://github.com/Zaibten/Zaibten-Bluetooth-Chat-Application) |
+| 🧬 **Health & learning** | 3D anatomy learning app with admin, health assistant, hospital systems | [Anatomy App](https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo) · [Server](https://github.com/Zaibten/Anatomy-Server-Code-NodeJS-Express-Mongo) · [Admin](https://github.com/Zaibten/Anatomy-Admin-Panel-using-Nodejs) |
+| 🔥 **Safety & vision AI** | Real-time fire detection, helmet detection, face-recognition attendance | [Fire](https://github.com/Zaibten/Real-Time-Fire-Detection-System) · [Helmet](https://github.com/Zaibten/Helmet-Detection-Using-Machine-Learning-Deep-Learning) · [Attendance](https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization) |
+| 📊 **Data & analytics** | Review scraping and analysis, crime-news NLP, price prediction models | [Scraper](https://github.com/Zaibten/Zaibten-Customer-Reviews-Analysis-Scrapper) · [Flask Analysis](https://github.com/Zaibten/Customer-Review-Analysis-Flask-Application) · [Crime NLP](https://github.com/Zaibten/Crime-News-AI-NLP-Machine-Learning) |
+
+<img src="./divider.svg" width="100%"/>
+
+<a id="-ai-lab"></a>
+<img src="./hdr-06.svg" width="100%"/>
 
 <div align="center"><img src="./neural.svg" width="100%"/></div>
 
@@ -209,7 +233,7 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 
 <img src="./divider.svg" width="100%"/>
 
-<img src="./hdr-06.svg" width="100%"/>
+<img src="./hdr-07.svg" width="100%"/>
 
 <p align="center">
 <a href="https://github.com/Zaibten/Code-Sync"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Code-Sync&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
@@ -228,29 +252,124 @@ Marketplace with live Chart.js dashboard, agreement emails and push notification
 <a href="https://github.com/Zaibten/3D-Modern-Marketing-Website"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=3D-Modern-Marketing-Website&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
 </p>
 
-<details>
-<summary><b>📦 All 31 repositories, organized</b></summary>
+<p align="center">
+<a href="https://github.com/Zaibten/Zaibten-Police-Management-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Police-Management-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Skillsync-Interviewer"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Skillsync-Interviewer&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Zaibten/Zaibten-Food-Order-Management-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Food-Order-Management-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Confera-MERN-Conference-Application"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Confera-MERN-Conference-Application&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Zaibten/Real-Time-Fire-Detection-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Real-Time-Fire-Detection-System&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Inventory-Management-System-In-Nextjs-and-Supabase&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Car-Pooling-Application-Using-Flutter-React"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Car-Pooling-Application-Using-Flutter-React&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Zaibten/Helmet-Detection-Using-Machine-Learning-Deep-Learning"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Helmet-Detection-Using-Machine-Learning-Deep-Learning&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Zaibten-Customer-Reviews-Analysis-Scrapper"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Zaibten-Customer-Reviews-Analysis-Scrapper&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Zaibten/PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+<a href="https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Zaibten&repo=Attendance-Management-System-In-React-Firebase-Using-Face-Recognization&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&text_color=9fb3c8&icon_color=ff2d95&show_owner=false"/></a>
+</p>
+
+
+
+<img src="./divider.svg" width="100%"/>
+
+<a id="-project-universe"></a>
+<img src="./hdr-08.svg" width="100%"/>
+
+<p align="center"><i>All 150 public repositories, one cell each, colored by category.</i></p>
+
+<div align="center">
+<img src="./wall.svg" width="100%"/>
+<br/><br/>
+<img src="./languages.svg" width="100%"/>
+</div>
+
 <br/>
 
-| Category | Repositories |
-|:--|:--|
-| 🤖 **AI & ML** | [Face-Trace](https://github.com/Zaibten/Face-Trace-Criminal-Sketch-AI-System) · [DapeMotion-AI](https://github.com/Zaibten/DapeMotion-AI) · [Zaibten-AI-Agents](https://github.com/Zaibten/Zaibten-AI-Agents) · [Voice-Agent-Backend](https://github.com/Zaibten/Zaibten-Voice-Agent-Backend) · [VirtueMod](https://github.com/Zaibten/VirtueMod-MERN-WebApplication) · [Virtue-Mod-Model-Generation](https://github.com/Zaibten/Virtue-Mod-Model-Generation) · [Paper-Checking-ML](https://github.com/Zaibten/Paper-Checking-Machine-Learning-Model) · [Sign-Language-Detection](https://github.com/Zaibten/Sign-Language-Detection-React-Python-Application) |
-| 🔎 **Smart AI Tool** | [Web App](https://github.com/Zaibten/Smart-AI-Tool-Mern-Stack-Web-Application) · [Server](https://github.com/Zaibten/Smart-AI-Tool-Server) · [Server 2.0](https://github.com/Zaibten/Smart-AI-Tool-Server-2.0) · [Admin Panel](https://github.com/Zaibten/Smart-AI-Tool-Admin-Panel) |
-| 🔄 **Code Sync** | [App](https://github.com/Zaibten/Code-Sync) · [Server](https://github.com/Zaibten/Code-Sync-Server) · [Admin Panel](https://github.com/Zaibten/Code-Sync-Admin-Panel) |
-| 👷 **Smart Labor Hub** | [Mobile](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry) · [Server](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Server) · [Industry Dashboard](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Dashboard) · [WebView](https://github.com/Zaibten/Web-View-Dashbaord) · [Dashboard Server](https://github.com/Zaibten/Dashbaord-Server) |
-| 📖 **Story Teller** | [Flutter App](https://github.com/Zaibten/Story-Teller-Flutter-Nodejs-Mobile-Application) · [Magic-Story-Server](https://github.com/Zaibten/Magic-Story-Server) |
-| 💄 **Salon Platform** | [Multi-Beauty-Salon](https://github.com/Zaibten/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase) · [Multi-Saloon-Panel](https://github.com/Zaibten/Multi-Saloon-Panel) |
-| 🧰 **Business & Web** | [Pharmacy Wholesaler System](https://github.com/Zaibten/Pharmacy-Wholeseller-Supplier-Management-System) · [3D Marketing Website](https://github.com/Zaibten/3D-Modern-Marketing-Website) · [FYP Portfolio Website](https://github.com/Zaibten/Final-Year-Project-Portfolio-Website) · [Skill-Bridge](https://github.com/Zaibten/Skill-Bridge) |
-| 📈 **Trading** | [Gold-Scalping-Trading-Bot (MQL5)](https://github.com/Zaibten/Gold-Scalping-Trading-Bot) |
+### 📦 Full catalog
+
+<details>
+<summary><b>Product Platforms · 47 repos</b></summary>
+<br/>
+
+[Face-Trace-Criminal-Sketch-AI-System](https://github.com/Zaibten/Face-Trace-Criminal-Sketch-AI-System) · [DapeMotion-AI](https://github.com/Zaibten/DapeMotion-AI) · [Smart-AI-Tool-Mern-Stack-Web-Application](https://github.com/Zaibten/Smart-AI-Tool-Mern-Stack-Web-Application) · [Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase](https://github.com/Zaibten/Multi-Beauty-Salon-Web-Application-In-ReactJS-Firebase) · [Multi-Saloon-Panel](https://github.com/Zaibten/Multi-Saloon-Panel) · [VirtueMod-MERN-WebApplication](https://github.com/Zaibten/VirtueMod-MERN-WebApplication) · [Zaibten-AI-Agents](https://github.com/Zaibten/Zaibten-AI-Agents) · [Zaibten-Voice-Agent-Backend](https://github.com/Zaibten/Zaibten-Voice-Agent-Backend) · [Code-Sync](https://github.com/Zaibten/Code-Sync) · [Code-Sync-Server](https://github.com/Zaibten/Code-Sync-Server) · [Smart-Labor-Hiring-Management-System-for-Textile-Industry-Dashboard](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Dashboard) · [Smart-AI-Tool-Server-2.0](https://github.com/Zaibten/Smart-AI-Tool-Server-2.0) · [Smart-Labor-Hiring-Management-System-for-Textile-Industry-Server](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry-Server) · [Smart-Labor-Hiring-Management-System-for-Textile-Industry](https://github.com/Zaibten/Smart-Labor-Hiring-Management-System-for-Textile-Industry) · [Smart-AI-Tool-Admin-Panel](https://github.com/Zaibten/Smart-AI-Tool-Admin-Panel) · [Story-Teller-Flutter-Nodejs-Mobile-Application](https://github.com/Zaibten/Story-Teller-Flutter-Nodejs-Mobile-Application) · [Magic-Story-Server](https://github.com/Zaibten/Magic-Story-Server) · [Web-View-Dashbaord](https://github.com/Zaibten/Web-View-Dashbaord) · [Dashbaord-Server](https://github.com/Zaibten/Dashbaord-Server) · [Virtue-Mod-Model-Generation](https://github.com/Zaibten/Virtue-Mod-Model-Generation) · [Code-Sync-Admin-Panel](https://github.com/Zaibten/Code-Sync-Admin-Panel) · [Smart-AI-Tool-Server](https://github.com/Zaibten/Smart-AI-Tool-Server) · [PMS-Server-Configuration](https://github.com/Zaibten/PMS-Server-Configuration) · [Confera-MERN-Conference-Application](https://github.com/Zaibten/Confera-MERN-Conference-Application) · [SyncMeet-Server](https://github.com/Zaibten/SyncMeet-Server) · [Zaibten-Food-Order-Management-System](https://github.com/Zaibten/Zaibten-Food-Order-Management-System) · [Zaibten-Food-Order-Management-System-Restaurent-Side](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Restaurent-Side) · [Zaibten-Food-Order-Management-System-Admin-Panel](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Admin-Panel) · [Zaibten-Police-Management-System](https://github.com/Zaibten/Zaibten-Police-Management-System) · [Zaibten-Police-Server](https://github.com/Zaibten/Zaibten-Police-Server) · [Skillsync-Interviewer](https://github.com/Zaibten/Skillsync-Interviewer) · [pms](https://github.com/Zaibten/pms) · [Zaibten-Police-Management-Mobile-Application](https://github.com/Zaibten/Zaibten-Police-Management-Mobile-Application) · [Zaibten-AI-Interviewer](https://github.com/Zaibten/Zaibten-AI-Interviewer) · [Zaibten-Food-Order-Management-System-Server-Side](https://github.com/Zaibten/Zaibten-Food-Order-Management-System-Server-Side) · [Zaibten-Customer-Reviews-Analysis-Scrapper](https://github.com/Zaibten/Zaibten-Customer-Reviews-Analysis-Scrapper) · [Glam-The-Girl-Admin-Panel](https://github.com/Zaibten/Glam-The-Girl-Admin-Panel) · [Zaibten-AI-Interviewer-Server](https://github.com/Zaibten/Zaibten-AI-Interviewer-Server) · [Saloon-Webview-For-Skincare-Recommandation](https://github.com/Zaibten/Saloon-Webview-For-Skincare-Recommandation) · [Virtue-Mod-Admin-Panel](https://github.com/Zaibten/Virtue-Mod-Admin-Panel) · [Email-Service](https://github.com/Zaibten/Email-Service) · [VirtueMod-Server](https://github.com/Zaibten/VirtueMod-Server) · [Zaibten-Scrapper-Backend-Server](https://github.com/Zaibten/Zaibten-Scrapper-Backend-Server) · [Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo](https://github.com/Zaibten/Anatomy-React-Mobile-Application-With-NodeJS-And-Mongo) · [Anatomy-Server-Code-NodeJS-Express-Mongo](https://github.com/Zaibten/Anatomy-Server-Code-NodeJS-Express-Mongo) · [Anatomy-Admin-Panel-using-Nodejs](https://github.com/Zaibten/Anatomy-Admin-Panel-using-Nodejs) · [NLP-Machine-Learning-Anatomy-Quiz-Jupyter-Notebook](https://github.com/Zaibten/NLP-Machine-Learning-Anatomy-Quiz-Jupyter-Notebook)
 
 </details>
 
-<p align="center"><a href="https://github.com/Zaibten?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-%E2%86%92-00f5ff?style=for-the-badge&labelColor=05070d"/></a></p>
+<details>
+<summary><b>AI & Machine Learning · 26 repos</b></summary>
+<br/>
+
+[Paper-Checking-Machine-Learning-Model](https://github.com/Zaibten/Paper-Checking-Machine-Learning-Model) · [Sign-Language-Detection-React-Python-Application](https://github.com/Zaibten/Sign-Language-Detection-React-Python-Application) · [Real-Time-Fire-Detection-System](https://github.com/Zaibten/Real-Time-Fire-Detection-System) · [Attendance-Management-System-In-React-Firebase-Using-Face-Recognization](https://github.com/Zaibten/Attendance-Management-System-In-React-Firebase-Using-Face-Recognization) · [AI-Inventory-Management-Django-Python](https://github.com/Zaibten/AI-Inventory-Management-Django-Python) · [Criminal-Detection-Web-App-Using-Python-Django](https://github.com/Zaibten/Criminal-Detection-Web-App-Using-Python-Django) · [Crime-News-AI-NLP-Machine-Learning](https://github.com/Zaibten/Crime-News-AI-NLP-Machine-Learning) · [Customer-Review-Analysis-Flask-Application](https://github.com/Zaibten/Customer-Review-Analysis-Flask-Application) · [Helmet-Detection-Using-Machine-Learning-Deep-Learning](https://github.com/Zaibten/Helmet-Detection-Using-Machine-Learning-Deep-Learning) · [NLP-Machine-Learning-AI-Inventory-Management-Trends](https://github.com/Zaibten/NLP-Machine-Learning-AI-Inventory-Management-Trends) · [PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI](https://github.com/Zaibten/PictureAI-MobileApp-On-Flutter-NodeJS-OpenAI) · [Carit-Python-Jupyter-Code](https://github.com/Zaibten/Carit-Python-Jupyter-Code) · [Criminal-Detection-Model-Using-Machine-Learning](https://github.com/Zaibten/Criminal-Detection-Model-Using-Machine-Learning) · [Carit-Car-Auction-Price-Prediction-Car-Verification-Web-Application-On-DJango](https://github.com/Zaibten/Carit-Car-Auction-Price-Prediction-Car-Verification-Web-Application-On-DJango) · [Simrank-Algorithm-For-Bitcion-Price-Prediction](https://github.com/Zaibten/Simrank-Algorithm-For-Bitcion-Price-Prediction) · [Car-Price-Prediction-Web-Applicatioin-Using-Machine-Learning](https://github.com/Zaibten/Car-Price-Prediction-Web-Applicatioin-Using-Machine-Learning) · [Chat-GPT-Using-React-Node-JS](https://github.com/Zaibten/Chat-GPT-Using-React-Node-JS) · [Thesis-with-ML](https://github.com/Zaibten/Thesis-with-ML) · [Bitcion-Price-Prediction-Algorithm-In-Python-](https://github.com/Zaibten/Bitcion-Price-Prediction-Algorithm-In-Python-) · [News-Website-Using-HTML-CSS-Javascript-Bootstrap-And-Jquery](https://github.com/Zaibten/News-Website-Using-HTML-CSS-Javascript-Bootstrap-And-Jquery) · [ICE-BERG-Company-Website-Using-HTML-CSS-Javascript-Bootstrap-And-Jquery-1](https://github.com/Zaibten/ICE-BERG-Company-Website-Using-HTML-CSS-Javascript-Bootstrap-And-Jquery-1) · [Face-Recognization-Project-Numerical-Computing](https://github.com/Zaibten/Face-Recognization-Project-Numerical-Computing) · [ConsoleComputerControllingAndDetectionSystem-OperatingSystem](https://github.com/Zaibten/ConsoleComputerControllingAndDetectionSystem-OperatingSystem) · [LIFIResearchReportAndPresentation-DataCommunicationAndNetworking](https://github.com/Zaibten/LIFIResearchReportAndPresentation-DataCommunicationAndNetworking) · [FireAlarm-BasicElectronics](https://github.com/Zaibten/FireAlarm-BasicElectronics) · [ComputerControllingAndDetailsDetectionSystemWithSpeechReconization-OperatingSystems](https://github.com/Zaibten/ComputerControllingAndDetailsDetectionSystemWithSpeechReconization-OperatingSystems)
+
+</details>
+
+<details>
+<summary><b>Business Systems · 16 repos</b></summary>
+<br/>
+
+[Pharmacy-Wholeseller-Supplier-Management-System](https://github.com/Zaibten/Pharmacy-Wholeseller-Supplier-Management-System) · [Inventory-Management-System-In-Nextjs-and-Supabase](https://github.com/Zaibten/Inventory-Management-System-In-Nextjs-and-Supabase) · [Zaibten-POS-Inventory-Management-System-In-PHP-v8](https://github.com/Zaibten/Zaibten-POS-Inventory-Management-System-In-PHP-v8) · [School-Management-System-React-Native](https://github.com/Zaibten/School-Management-System-React-Native) · [School-Management-System-PHP](https://github.com/Zaibten/School-Management-System-PHP) · [Inventory-Management-System-In-PHP-v-7.0](https://github.com/Zaibten/Inventory-Management-System-In-PHP-v-7.0) · [Reataurent-Management-System-PHP-v-7.0](https://github.com/Zaibten/Reataurent-Management-System-PHP-v-7.0) · [Zaibten-Inventory-Management-System-In-PHP](https://github.com/Zaibten/Zaibten-Inventory-Management-System-In-PHP) · [PHP-POS-Inventory-Management-With-HRM](https://github.com/Zaibten/PHP-POS-Inventory-Management-With-HRM) · [Ecommerce-Website-With-Admin-Panel-Of-ERP-CRM](https://github.com/Zaibten/Ecommerce-Website-With-Admin-Panel-Of-ERP-CRM) · [Car-Pooling-Application-Using-Flutter-React](https://github.com/Zaibten/Car-Pooling-Application-Using-Flutter-React) · [Andriod-Inventory-System-Using-SQLite](https://github.com/Zaibten/Andriod-Inventory-System-Using-SQLite) · [Shopify-Mahcart-Store-With-Chatbot-And-Social-Media-Integration](https://github.com/Zaibten/Shopify-Mahcart-Store-With-Chatbot-And-Social-Media-Integration) · [Travel-Agency-Web-Application-With-Admin-Dashboard-](https://github.com/Zaibten/Travel-Agency-Web-Application-With-Admin-Dashboard-) · [Zaibten-Ecommerce-Wordpress-Website](https://github.com/Zaibten/Zaibten-Ecommerce-Wordpress-Website) · [DOWHospitalManagementSystem-InWinformC-.net](https://github.com/Zaibten/DOWHospitalManagementSystem-InWinformC-.net)
+
+</details>
+
+<details>
+<summary><b>Mobile Apps · 7 repos</b></summary>
+<br/>
+
+[Zaibten-Bluetooth-Chat-Application](https://github.com/Zaibten/Zaibten-Bluetooth-Chat-Application) · [Health-Assistant-Andriod-Application](https://github.com/Zaibten/Health-Assistant-Andriod-Application) · [Android-Smart-CheckIn-Application](https://github.com/Zaibten/Android-Smart-CheckIn-Application) · [Currency-Converter-Application-In-Java-Andriod](https://github.com/Zaibten/Currency-Converter-Application-In-Java-Andriod) · [Andriod-Daily-Expense-Tracker](https://github.com/Zaibten/Andriod-Daily-Expense-Tracker) · [Summit-Mobile-Application-On-Flutter](https://github.com/Zaibten/Summit-Mobile-Application-On-Flutter) · [Final-Year-Project-FITFAT-Mobile-Application-On-Flutter](https://github.com/Zaibten/Final-Year-Project-FITFAT-Mobile-Application-On-Flutter)
+
+</details>
+
+<details>
+<summary><b>Websites & Web Apps · 6 repos</b></summary>
+<br/>
+
+[3D-Modern-Marketing-Website](https://github.com/Zaibten/3D-Modern-Marketing-Website) · [AutoInven-Management-System](https://github.com/Zaibten/AutoInven-Management-System) · [Zaibten-Friendship-Verse](https://github.com/Zaibten/Zaibten-Friendship-Verse) · [Zaibten-Happy-Verse](https://github.com/Zaibten/Zaibten-Happy-Verse) · [CO2-Home-Savers](https://github.com/Zaibten/CO2-Home-Savers) · [Admin-Panel-Template](https://github.com/Zaibten/Admin-Panel-Template)
+
+</details>
+
+<details>
+<summary><b>Security & Networking · 1 repos</b></summary>
+<br/>
+
+[SQL-Injections-By-SQL-Map](https://github.com/Zaibten/SQL-Injections-By-SQL-Map)
+
+</details>
+
+<details>
+<summary><b>University Coursework · 38 repos</b></summary>
+<br/>
+
+[Final-Year-Project-Portfolio-Website](https://github.com/Zaibten/Final-Year-Project-Portfolio-Website) · [Ecommerce-MERN-Website](https://github.com/Zaibten/Ecommerce-MERN-Website) · [Social-Networks-Analysis-Project](https://github.com/Zaibten/Social-Networks-Analysis-Project) · [Hospital-Management-System-IIA-Project](https://github.com/Zaibten/Hospital-Management-System-IIA-Project) · [WebDevelopmentProject](https://github.com/Zaibten/WebDevelopmentProject) · [Hospital-Management-System-In-CISCO-Using-VLSM](https://github.com/Zaibten/Hospital-Management-System-In-CISCO-Using-VLSM) · [Compiler-Construction-Project](https://github.com/Zaibten/Compiler-Construction-Project) · [Design-Pattern-Project-Of-OOARD-2.0](https://github.com/Zaibten/Design-Pattern-Project-Of-OOARD-2.0) · [Routing-Project](https://github.com/Zaibten/Routing-Project) · [Design-Pattern-Project-3](https://github.com/Zaibten/Design-Pattern-Project-3) · [Design-Pattern-Project-2](https://github.com/Zaibten/Design-Pattern-Project-2) · [Numerical-Computing-Research-Report-On-Bisection-Method](https://github.com/Zaibten/Numerical-Computing-Research-Report-On-Bisection-Method) · [Design-Pattern-Project-1](https://github.com/Zaibten/Design-Pattern-Project-1) · [NFA-and-DFA-Implementation-Theory-Of-Automata](https://github.com/Zaibten/NFA-and-DFA-Implementation-Theory-Of-Automata) · [DCN-Project-Hospital-Management-System-On-Cisco-Packet-Tracer](https://github.com/Zaibten/DCN-Project-Hospital-Management-System-On-Cisco-Packet-Tracer) · [SupermartManagementSystem-CSharpWinform](https://github.com/Zaibten/SupermartManagementSystem-CSharpWinform) · [InventoryManagementSystemIn-ASP.net-CSharp](https://github.com/Zaibten/InventoryManagementSystemIn-ASP.net-CSharp) · [EDonation-SoftwareEngineering](https://github.com/Zaibten/EDonation-SoftwareEngineering) · [VLANLANSPowerPointPresentation-DataCommunicationAndNetworking](https://github.com/Zaibten/VLANLANSPowerPointPresentation-DataCommunicationAndNetworking) · [CyberSecurityResearchReport-DataCommunicationAndNetworking](https://github.com/Zaibten/CyberSecurityResearchReport-DataCommunicationAndNetworking) · [ObjectOrientedAnalysisAndDesign-ProjectReports](https://github.com/Zaibten/ObjectOrientedAnalysisAndDesign-ProjectReports) · [AboutVision-VLMProject](https://github.com/Zaibten/AboutVision-VLMProject) · [BloodBankSystem-InCSharpWinformApplication](https://github.com/Zaibten/BloodBankSystem-InCSharpWinformApplication) · [ASTARAlgorithm-ArtificialIntelligence](https://github.com/Zaibten/ASTARAlgorithm-ArtificialIntelligence) · [RealStateManagementSystem-ObjectOrientedAnalysisAndDesign](https://github.com/Zaibten/RealStateManagementSystem-ObjectOrientedAnalysisAndDesign) · [SuperMartMYSQLProject-DatabaseManagementSystem](https://github.com/Zaibten/SuperMartMYSQLProject-DatabaseManagementSystem) · [InventoryManagementSystem-ObjectOrientedAnalysisAndDesign](https://github.com/Zaibten/InventoryManagementSystem-ObjectOrientedAnalysisAndDesign) · [ClientToServerSystemOnMultipleSystems-ParallelAndDistributedProgamming](https://github.com/Zaibten/ClientToServerSystemOnMultipleSystems-ParallelAndDistributedProgamming) · [DOWHospitalWebsite-IntroductionToInformationTechnology](https://github.com/Zaibten/DOWHospitalWebsite-IntroductionToInformationTechnology) · [BankManagementSystem-ObjectOrientedProgramming](https://github.com/Zaibten/BankManagementSystem-ObjectOrientedProgramming) · [IICTPracticeProjectWebsite](https://github.com/Zaibten/IICTPracticeProjectWebsite) · [RFIDBasedAttendanceSystem-ComputerArchitecture](https://github.com/Zaibten/RFIDBasedAttendanceSystem-ComputerArchitecture) · [ImplementationOfAstarAlgorithm-DataStructureAndAlgorithm](https://github.com/Zaibten/ImplementationOfAstarAlgorithm-DataStructureAndAlgorithm) · [PlayfairCipher-DiscreateMathamatics](https://github.com/Zaibten/PlayfairCipher-DiscreateMathamatics) · [InventoryManagementSystem-InPythonTKINTER](https://github.com/Zaibten/InventoryManagementSystem-InPythonTKINTER) · [LightFollowingCar-DigitalLogicAndDesign](https://github.com/Zaibten/LightFollowingCar-DigitalLogicAndDesign) · [CarShowroomManagementSystem-DatabaseManagementSystem](https://github.com/Zaibten/CarShowroomManagementSystem-DatabaseManagementSystem) · [Calculator-ComputerOraganizationAndAssemblyLanguage](https://github.com/Zaibten/Calculator-ComputerOraganizationAndAssemblyLanguage)
+
+</details>
+
+<details>
+<summary><b>Trading & Tools · 8 repos</b></summary>
+<br/>
+
+[Gold-Scalping-Trading-Bot](https://github.com/Zaibten/Gold-Scalping-Trading-Bot) · [Skill-Bridge](https://github.com/Zaibten/Skill-Bridge) · [Driving-Simulator-Game-Unity](https://github.com/Zaibten/Driving-Simulator-Game-Unity) · [Zaibten-Info-Backup](https://github.com/Zaibten/Zaibten-Info-Backup) · [Base-64-File](https://github.com/Zaibten/Base-64-File) · [Correlation-Coefficient-Web-Application-In-Node-Js](https://github.com/Zaibten/Correlation-Coefficient-Web-Application-In-Node-Js) · [ScientificCalculator-ProgrammingFundamental](https://github.com/Zaibten/ScientificCalculator-ProgrammingFundamental) · [Tic-Tac-Toe-Game-In-Console-C-Sharp](https://github.com/Zaibten/Tic-Tac-Toe-Game-In-Console-C-Sharp)
+
+</details>
+
+<p align="center"><a href="https://github.com/Zaibten?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_150_REPOSITORIES-%E2%86%92-00f5ff?style=for-the-badge&labelColor=05070d"/></a></p>
 
 <img src="./divider.svg" width="100%"/>
 
 <a id="-services"></a>
-<img src="./hdr-07.svg" width="100%"/>
+<img src="./hdr-09.svg" width="100%"/>
+
+<div align="center"><img src="./globe.svg" width="100%"/></div>
+
+<br/>
 
 <table align="center" width="100%">
 <tr>
@@ -289,6 +408,24 @@ flowchart LR
 | ⏱️ **Hourly / Ongoing** | Evolving products, maintenance | Continuous releases |
 | 🔁 **MVP Sprint** | Startups needing a demo-ready prototype | Working, deployable MVP |
 
+### ✅ Included in every project
+
+| 🧱 Engineering | 🔐 Security | 🚀 Delivery | 📚 Handoff |
+|:--|:--|:--|:--|
+| Clean, structured code | Authentication & hashed passwords | Production deployment | Documentation |
+| Reusable components | Input validation & safe APIs | Environment & config setup | Source code ownership |
+| Responsive across devices | Role-based admin panels | Performance checks | Walkthrough & support |
+
+### 🧪 Typical project flow
+
+| Step | What happens | You get |
+|:--|:--|:--|
+| 1️⃣ **Brief** | You describe the idea; I ask the right questions | Clear scope |
+| 2️⃣ **Plan** | Stack, milestones, timeline | Roadmap |
+| 3️⃣ **Build** | Incremental builds with regular demos | Working previews |
+| 4️⃣ **Launch** | Test, deploy, monitor | Live product |
+| 5️⃣ **Grow** | Fixes and new features | Ongoing support |
+
 ### 🧭 Principles
 
 | 🎯 Outcome-first | 🗣️ Clear communication | 🧱 Maintainable code | 🔧 Post-launch support |
@@ -298,7 +435,7 @@ flowchart LR
 <img src="./divider.svg" width="100%"/>
 
 <a id="-telemetry"></a>
-<img src="./hdr-08.svg" width="100%"/>
+<img src="./hdr-10.svg" width="100%"/>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Zaibten&show_icons=true&theme=transparent&bg_color=05070d&border_color=00f5ff&title_color=00f5ff&icon_color=ff2d95&text_color=9fb3c8&count_private=true"/>
@@ -319,7 +456,12 @@ flowchart LR
 <img src="./divider.svg" width="100%"/>
 
 <a id="-faq"></a>
-<img src="./hdr-09.svg" width="100%"/>
+<img src="./hdr-11.svg" width="100%"/>
+
+<details>
+<summary><b>How many projects have you delivered?</b></summary>
+<br/>150+ client projects across healthcare, law enforcement, retail, education, food, textile and AI. The public repositories above are a sample of that work.
+</details>
 
 <details>
 <summary><b>How do we start working together?</b></summary>
@@ -349,7 +491,7 @@ flowchart LR
 <img src="./divider.svg" width="100%"/>
 
 <a id="-contact"></a>
-<img src="./hdr-10.svg" width="100%"/>
+<img src="./hdr-12.svg" width="100%"/>
 
 <div align="center">
 

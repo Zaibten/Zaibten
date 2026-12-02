@@ -555,7 +555,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=00F5FF&background=00000000&center=true&vCenter=true&width=750&height=60&lines=%3E%20have%20a%20project%20in%20mind%3F;%3E%20let%27s%20build%20it.%20reply%20time%3A%20%3C%2024h;%3E%20transmitting%20...%20connection%20secure%20%F0%9F%94%92"/>
+<img src="./contact-typing.svg" width="750" alt="have a project in mind?"/>
 
 <br/>
 
@@ -570,7 +570,7 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2600&pause=800&color=7C3AED&background=00000000&center=true&vCenter=true&width=500&height=40&lines=%2F%2F%20build.%20ship.%20iterate.;%2F%2F%20%E2%80%94%20Muzamil%20Khan"/>
+<img src="./signoff.svg" width="500" alt="build. ship. iterate."/>
 
 </div>
 

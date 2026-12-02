@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Muzamil Khan — AI-core banner"/>
+<img src="banner.svg" width="100%" alt="Muzamil Khan — AI-core banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=00F5FF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=%3E%20boot%20sequence%20complete%20%E2%9C%94;%3E%20hello%20human.%20I%20am%20MZ-BOT%2C%20Muzamil%27s%20AI%20core.;%3E%20mission%3A%20turn%20ideas%20into%20live%2C%20shipped%20software;%3E%20scanning%20repos%20...%2031%20found%20%C2%B7%20all%20systems%20GO"/>
 
